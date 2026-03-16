@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Employee</title>
+<style>
+body {
+	font-family: 'Segoe UI', sans-serif;
+	background: #f4f7f9;
+	margin: 0;
+	display: flex;
+	justify-content: center;
+	padding: 40px 20px;
+}
+
+.card {
+	background: #fff;
+	width: 100%;
+	max-width: 450px;
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+	text-align: center;
+	color: #333;
+	margin-bottom: 25px;
+}
+
+.form-group {
+	margin-bottom: 15px;
+}
+
+label {
+	display: block;
+	margin-bottom: 5px;
+	font-size: 14px;
+	color: #666;
+	font-weight: bold;
+}
+
+input {
+	width: 100%;
+	padding: 12px;
+	border: 1px solid #ddd;
+	border-radius: 6px;
+	box-sizing: border-box;
+	font-size: 16px;
+}
+
+button {
+	width: 100%;
+	padding: 14px;
+	background: #28a745;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	font-size: 16px;
+	font-weight: bold;
+	cursor: pointer;
+	margin-top: 10px;
+}
+
+.back-link {
+	display: block;
+	text-align: center;
+	margin-top: 15px;
+	color: #3498db;
+	text-decoration: none;
+}
+</style>
+</head>
+<body>
+	<div class="card">
+		<h2>Add Employee</h2>
+		<form action="SaveEmployee" method="post"
+			enctype="multipart/form-data">
+			<div class="form-group">
+				<label>Name</label><input type="text" name="name" required>
+			</div>
+			<div class="form-group">
+				<label>Email</label><input type="email" name="email" required>
+			</div>
+			<div class="form-group">
+				<label>Designation</label><input type="text" name="desig" required>
+			</div>
+			<div class="form-group">
+				<label>Salary</label><input type="number" name="salary" required>
+			</div>
+			<div class="form-group">
+				<label>Photo</label><input type="file" name="photo" accept="image/*">
+			</div>
+			<button type="submit">Save Employee</button>
+		</form>
+		<a href="ViewEmployees" class="back-link">← View All Employees</a>
+	</div>
+</body>
+</html>
